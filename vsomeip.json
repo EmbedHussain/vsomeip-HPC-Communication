@@ -1,0 +1,14 @@
+{
+  "applications": [
+    { "name": "server", "id": "0x1111" },
+    { "name": "client", "id": "0x2222" }
+  ],
+  "services": [
+    {
+      "service": "0x1234",
+      "instance": "0x5678",
+      "unreliable": "30509"
+    }
+  ],
+  "routing": "server"
+}
